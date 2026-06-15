@@ -69,18 +69,6 @@ The released subset is sufficient to:
 * **Resolution:** High-resolution aerial imagery
 * **Time Periods:** Multiple field collection sessions (different seasons and lighting conditions)
 
----
-
-## 📁 Data Content (Released Part)
-
-The released subset includes:
-
-* Representative UAV image frames
-* Typical navigation scenarios
-* Annotated vessel detection samples (if applicable)
-* Selected sequences for testing and validation
-
-⚠️ Full temporal sequences and raw video streams are not included in this release.
 
 ---
 
