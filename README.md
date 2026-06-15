@@ -67,7 +67,6 @@ The released subset is sufficient to:
 * **Platform:** UAV aerial surveillance system
 * **Location:** Yangtze River (Jiangsu section), China
 * **Resolution:** High-resolution aerial imagery
-* **Time Periods:** Multiple field collection sessions (different seasons and lighting conditions)
 
 
 ---
