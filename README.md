@@ -24,13 +24,6 @@ More data and annotations will be updated after further organization.
 
 ---
 
-## 📦 Dataset Access
-
-The dataset is available at:
-
-`<DATASET_LINK>`
-
----
 
 ## 📌 Notes
 
